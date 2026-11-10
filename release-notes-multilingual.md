@@ -15,7 +15,6 @@
 | Insight Performance Management (IOSH) | ja / en / zh | ja → ja, zh → zh, それ以外 → en |
 | Insight AI Doc Factory (IOSD) | ja / en / zh | ja → ja, zh → zh, それ以外 → en |
 | Insight Training Studio (INMV) | ja / en / zh / ko | ja → ja, zh → zh, ko → ko, それ以外 → en |
-| Insight Agent (INAG) | ja / en | ja → ja, それ以外 → en |
 
 ## 互換性
 
